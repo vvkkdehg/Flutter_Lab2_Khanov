@@ -1,17 +1,30 @@
-# first_flutter_app
+## Лабораторная работа №2. Знакомство с Flutter
 
-A new Flutter project.
+#### Описание
+Знакомство с Flutter. Создание первого Flutter-проекта в браузере Chrome
 
-## Getting Started
+#### Автор
 
-This project is a starting point for a Flutter application.
+*ФИО:* Ханов Владислав Вячеславович
+*Группа:* ИСП-231
 
-A few resources to get you started if this is your first Flutter project:
+#### Стек  и версии
+- Flutter 3.41.1
+- Dart 3.11.0
+- Платформа: Web (Chrome)
+- IDE: VS Code
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+![Скриншот 9](./img/step9_Khanov.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+#### Как запустить?
+
+1. Клонировать репозиторий
+2. Перейти в папку проекта
+3. Выполнить `flutter pub get`
+4. Запустить командой `flutter run -d chrome`
+
+#### Что изучили?
+
+1. Мы научились подключать и создавать проект flutter
+2. Изучили структуру проекта и базовые концепции фреймворка - виджеты и дерево виджетов
+3. Научились запускать проект в браузере Chrome
